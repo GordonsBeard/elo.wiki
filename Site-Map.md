@@ -1,7 +1,7 @@
 This is the planned page hierarchy for ELO. Feel free to change it as needed
 
 * /
-  * /g/*game.abv*/
+  * /g/*game.slug*/
   * /l/create
   * /l/*ladder.slug*/
     * /l/*ladder.slug*/join/
