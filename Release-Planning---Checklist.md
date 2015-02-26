@@ -23,6 +23,7 @@ This page will be very much in flux as we define future features. Before "shippi
 * Challenges can be issued
 * Challenges can be accepted/denied
 * Challenges can timeout if not accepted fast enough
+* Challenges can be retracted before a timeout period for no penalty. **requires database change**
 * Matches can timeout if not reported upon fast enough
 * Users will be notified of open challenges
 * Users will be notified of scheduled matches
