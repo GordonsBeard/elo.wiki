@@ -31,7 +31,7 @@ This page will be very much in flux as we define future features. Before "shippi
 
 **Rank Handling**
 * Last place always gets up arrow
-* First place cannot challenge
+* First place cannot challenge (get an up arrow)
 * User can only challenge those above them with an up arrow, and below them with a down arrow.
 * Losers always get a down arrow
 * Winners always get an up arrow
