@@ -1,1 +1,1 @@
-Welcome to the elo wiki!
+Welcome to the ELO wiki!
